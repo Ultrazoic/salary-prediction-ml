@@ -1,2 +1,25 @@
-# salary-prediction-ml
-Machine Learning project that predicts salaries using Linear Regression with data preprocessing, encoding, scaling, and model evaluation (R² ≈ 0.936). Dataset is used from kaggle, the main idea is to determine avg salary of an employee globally after AI impact on jobs. 
+# Salary Prediction using Machine Learning
+
+This project predicts salaries using a machine learning regression model.
+
+## Technologies
+- Python
+- Pandas
+- Scikit-learn
+- Matplotlib
+
+## Model
+Linear Regression
+
+## Results
+R² Score: 0.936
+MAE: $8478
+
+The model explains ~93.6% of salary variance.
+
+## Workflow
+1. Data Cleaning
+2. Feature Encoding (OneHotEncoder)
+3. Feature Scaling
+4. Model Training
+5. Model Evaluation
